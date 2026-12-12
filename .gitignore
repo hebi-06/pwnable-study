@@ -20,3 +20,7 @@ __pycache__/
 core
 core.*
 .venv/
+
+# 로컬 연습용 더미 플래그
+flag.txt
+**/flag.txt

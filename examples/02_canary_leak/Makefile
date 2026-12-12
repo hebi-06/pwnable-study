@@ -8,3 +8,6 @@ debug: vuln
 	gdb ./vuln
 clean:
 	rm -f vuln
+-no-pie -fcf-protection=none
+
+gcc -no-pie -fcf-protection=none -o vuln vuln.c

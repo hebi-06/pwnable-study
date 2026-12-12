@@ -8,3 +8,6 @@ debug: vuln
 	gdb ./vuln
 clean:
 	rm -f vuln
+
+
+gcc -fno-stack-protector -no-pie -fcf-protection=none -o vuln vuln.c
